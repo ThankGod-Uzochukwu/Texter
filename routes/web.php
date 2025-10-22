@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\TextController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -13,12 +14,15 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
-});
-Route::get('/home', function () {
-    return view('home');
-});
-Route::get('/view', function () {
-    return view('viewer');
-});
+Route::get('/', [TextController::class, 'index']);
+
+// Route::get('/', function () {
+//     return view('welcome');
+// });
+
+// Route::get('/home', function () {
+//     return view('home');
+// });
+// Route::get('/view', function () {
+//     return view('viewer');
+// });
